@@ -150,6 +150,7 @@ lemma periodic_unitCube_partial_eq_zero {G : ℝ³ → ℝ}
       rw [hstep, hG_per]
   rw [MeasureTheory.setIntegral_congr_fun (MeasurableSet.univ_pi fun _ => measurableSet_Icc) hinner]
   simp
+
 lemma inner_eq_sum_fin3 (a c : ℝ³) : inner ℝ a c = ∑ j : Fin 3, a j * c j := by
   rw [EuclideanSpace.inner_eq_star_dotProduct]
   simp [dotProduct, mul_comm]
@@ -301,6 +302,7 @@ lemma energy_sub_eq_integral_swap {f : ℝ³ → ℝ → ℝ} {t₁ t₂ : ℝ} 
 end NSPeriodicL2Proof
 
 open NSPeriodicL2Proof
+
 theorem OMA.solution :
     OMA.R_NavierStokes_navier_stokes_existence_and_smoothness_periodic_R2_H2_R1_H2_R1.H1 := by
   intro u₀ _hu₀ T hT v p hsol
