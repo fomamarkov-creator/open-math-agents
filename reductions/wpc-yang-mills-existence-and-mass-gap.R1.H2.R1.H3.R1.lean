@@ -49,3 +49,4 @@ theorem main : H1 → H2 → OMA.R_wpc_yang_mills_existence_and_mass_gap_R1_H2_R
     (h1 g C order T k hn hsimple hreg hord hprop hcurv hstress hnone)
 
 end OMA.R_wpc_yang_mills_existence_and_mass_gap_R1_H2_R1_H3_R1
+
